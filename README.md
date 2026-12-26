@@ -99,7 +99,7 @@ print(df.groupby('Group')['Correct'].mean())
 
 ## Citation
 
-YOUR-FIRST-NAME YOUR-LAST-NAME (2026). *DQN-BKT Synthetic Dataset* (Version 1.0.0) [Data set]. GitHub. https://github.com/YOUR-USERNAME/dqn-bkt-synthetic-dataset
+Eram Fatima Siddiqui (2026). *DQN-BKT Synthetic Dataset* (Version 1.0.0) [Data set]. GitHub. https://github.com/YOUR-USERNAME/dqn-bkt-synthetic-dataset
 
 ## License
 
