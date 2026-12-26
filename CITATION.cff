@@ -7,7 +7,7 @@ date-released: 2026-12-26
 authors:
   - family-names: "Siddiqui"
     given-names: "Eram Fatima"
-repository-code: "https://github.com/YOUR-USERNAME/dqn-bkt-synthetic-dataset"
+repository-code: "https://github.com/EFSiddiqui/dqn-bkt-synthetic-dataset"
 license: CC-BY-4.0
 keywords:
   - synthetic-data
