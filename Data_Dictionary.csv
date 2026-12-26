@@ -1,0 +1,8 @@
+Variable,Description
+Learner_ID,Unique synthetic learner ID
+Group,Experimental/Control
+KC1-5,Knowledge component mastery
+Correct,Binary response
+Q_Value,Estimated DQN Q value
+Latency_ms,Decision latency
+Override,Teacher override flag

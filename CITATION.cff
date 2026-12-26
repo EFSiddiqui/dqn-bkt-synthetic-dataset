@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "DQN-BKT Synthetic Dataset"
+version: 1.0.0
+date-released: 2026-12-26
+authors:
+  - family-names: "YOUR-LAST-NAME"
+    given-names: "YOUR-FIRST-NAME"
+repository-code: "https://github.com/YOUR-USERNAME/dqn-bkt-synthetic-dataset"
+license: CC-BY-4.0
+keywords:
+  - synthetic-data
+  - knowledge-tracing
+  - reinforcement-learning
+  - adaptive-learning
